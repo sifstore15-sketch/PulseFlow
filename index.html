@@ -1,0 +1,1801 @@
+<!DOCTYPE html>
+<html lang="fr" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>PulseFlow — Suivi d'Habitudes & Agenda</title>
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="PulseFlow" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#09090B" />
+  <link id="apple-touch-icon-link" rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace']
+          },
+          colors: {
+            obsidian: '#09090B',
+            surface: '#111115',
+            elevated: '#18181D'
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap');
+
+    :root {
+      --spring-ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --bounce-ease: cubic-bezier(0.34, 1.56, 0.64, 1);
+      --bg-app: #09090B;
+      --bg-card: rgba(24, 24, 29, 0.72);
+      --bg-card-hover: rgba(32, 32, 40, 0.88);
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --text-main: #F4F4F5;
+      --text-muted: #A1A1AA;
+    }
+
+    html:not(.dark) {
+      --bg-app: #F5F6FA;
+      --bg-card: rgba(255, 255, 255, 0.88);
+      --bg-card-hover: rgba(255, 255, 255, 1);
+      --border-subtle: rgba(15, 23, 42, 0.09);
+      --text-main: #0F172A;
+      --text-muted: #64748B;
+    }
+
+    html, body {
+      width: 100%;
+      max-width: 100vw;
+      overflow-x: clip;
+    }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-app);
+      color: var(--text-main);
+      transition: background-color 0.4s var(--spring-ease), color 0.3s var(--spring-ease);
+    }
+    .safe-top {
+      padding-top: env(safe-area-inset-top, 0px);
+    }
+    .safe-bottom {
+      padding-bottom: calc(0.375rem + env(safe-area-inset-bottom, 0px));
+    }
+
+    /* Ambient animated mesh background */
+    .ambient-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .ambient-orb {
+      position: absolute;
+      border-radius: 9999px;
+      filter: blur(90px);
+      opacity: 0.22;
+      animation: floatOrb 18s ease-in-out infinite alternate;
+    }
+    html:not(.dark) .ambient-orb {
+      opacity: 0.14;
+    }
+    @keyframes floatOrb {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(30px, -25px, 0) scale(1.08); }
+      100% { transform: translate3d(-20px, 20px, 0) scale(0.96); }
+    }
+
+    /* Glassmorphic cards with spring hover */
+    .glass-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      transition: transform 0.35s var(--spring-ease), box-shadow 0.35s var(--spring-ease), background-color 0.3s ease, border-color 0.3s ease;
+    }
+    .glass-card-interactive:hover {
+      background: var(--bg-card-hover);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px -12px rgba(0, 0, 0, 0.45);
+      border-color: rgba(129, 140, 248, 0.28);
+    }
+    html:not(.dark) .glass-card-interactive:hover {
+      box-shadow: 0 14px 32px -12px rgba(15, 23, 42, 0.12);
+    }
+
+    /* Staggered entrance motion */
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translate3d(0, 16px, 0) scale(0.985);
+      }
+      to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+    }
+    .motion-enter {
+      opacity: 0;
+      animation: fadeSlideUp 0.52s var(--spring-ease) forwards;
+      animation-delay: calc(var(--stagger, 0) * 55ms);
+    }
+
+    /* View switch transition */
+    @keyframes viewReveal {
+      from {
+        opacity: 0;
+        transform: translate3d(0, 10px, 0);
+      }
+      to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+      }
+    }
+    .view-animate {
+      animation: viewReveal 0.42s var(--spring-ease) forwards;
+    }
+
+    /* Sliding pill indicator */
+    .nav-pill-track {
+      position: relative;
+    }
+    .nav-pill-slider {
+      position: absolute;
+      top: 4px;
+      bottom: 4px;
+      left: 0;
+      border-radius: 0.65rem;
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.22), rgba(139, 92, 246, 0.22));
+      border: 1px solid rgba(129, 140, 248, 0.35);
+      box-shadow: 0 4px 14px -4px rgba(99, 102, 241, 0.35);
+      transition: transform 0.42s var(--bounce-ease), width 0.42s var(--spring-ease);
+      pointer-events: none;
+      z-index: 0;
+    }
+    html:not(.dark) .nav-pill-slider {
+      background: #ffffff;
+      border-color: rgba(99, 102, 241, 0.25);
+      box-shadow: 0 2px 10px -2px rgba(15, 23, 42, 0.1);
+    }
+
+    /* Checkmark stroke draw + bounce */
+    .habit-check-btn {
+      transition: transform 0.28s var(--bounce-ease), background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .habit-check-btn:active {
+      transform: scale(0.86);
+    }
+    .habit-check-btn.is-checked {
+      animation: checkPop 0.45s var(--bounce-ease);
+    }
+    @keyframes checkPop {
+      0% { transform: scale(0.8); }
+      50% { transform: scale(1.18); }
+      100% { transform: scale(1); }
+    }
+    .check-svg path {
+      stroke-dasharray: 24;
+      stroke-dashoffset: 24;
+      transition: stroke-dashoffset 0.36s var(--spring-ease) 0.06s;
+    }
+    .is-checked .check-svg path {
+      stroke-dashoffset: 0;
+    }
+
+    /* Progress ring */
+    .ring-progress-circle {
+      transition: stroke-dashoffset 0.85s var(--spring-ease);
+    }
+
+    /* Modal spring animation */
+    @keyframes modalIn {
+      from {
+        opacity: 0;
+        transform: translate3d(0, 20px, 0) scale(0.95);
+      }
+      to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0) scale(1);
+      }
+    }
+    .modal-panel {
+      animation: modalIn 0.38s var(--spring-ease) forwards;
+    }
+
+    /* Pulse indicator for current time */
+    @keyframes pulseRing {
+      0% { transform: scale(0.9); opacity: 0.9; }
+      70% { transform: scale(1.9); opacity: 0; }
+      100% { transform: scale(1.9); opacity: 0; }
+    }
+    .live-dot::after {
+      content: '';
+      position: absolute;
+      inset: -3px;
+      border-radius: 9999px;
+      background: #6366F1;
+      animation: pulseRing 2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+    }
+
+    /* Toast animation */
+    @keyframes toastSlide {
+      from { opacity: 0; transform: translate3d(0, 16px, 0) scale(0.94); }
+      to { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+    }
+    .toast-item {
+      animation: toastSlide 0.35s var(--bounce-ease) forwards;
+    }
+
+    /* Reduced motion override */
+    .reduced-motion *,
+    .reduced-motion *::before,
+    .reduced-motion *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: rgba(161, 161, 170, 0.25); border-radius: 9999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(161, 161, 170, 0.45); }
+  </style>
+</head>
+<body class="min-h-screen antialiased selection:bg-indigo-500/30 selection:text-indigo-200">
+  <!-- Ambient Motion Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb w-[28rem] h-[28rem] bg-indigo-600 -top-24 -left-24"></div>
+    <div class="ambient-orb w-[24rem] h-[24rem] bg-violet-600 top-1/3 -right-24" style="animation-delay: -6s;"></div>
+    <div class="ambient-orb w-[20rem] h-[20rem] bg-emerald-500 -bottom-24 left-1/3" style="animation-delay: -11s;"></div>
+  </div>
+
+  <!-- Top Navigation Header -->
+  <header class="sticky top-0 z-30 w-full max-w-full overflow-x-clip safe-top border-b border-zinc-200/80 dark:border-white/[0.08] bg-white/95 dark:bg-obsidian/95 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-5 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-2 sm:gap-3">
+      <!-- Brand -->
+      <div class="flex items-center gap-2.5 shrink-0">
+        <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-black border border-zinc-800/40 dark:border-white/15 flex items-center justify-center shadow-md shadow-black/40 relative overflow-hidden shrink-0">
+          <img src="data:image/png;base64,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" alt="Logo PulseFlow" class="w-full h-full object-cover" />
+        </div>
+        <div class="leading-tight">
+          <span class="font-semibold tracking-tight text-sm sm:text-base block">PulseFlow</span>
+          <span class="text-[11px] text-zinc-500 dark:text-zinc-400 hidden sm:block">Habitudes &amp; Agenda</span>
+        </div>
+      </div>
+
+      <!-- Desktop Sliding Navigation -->
+      <nav id="desktop-nav" class="hidden md:flex items-center p-1 rounded-xl bg-zinc-100/90 dark:bg-white/[0.04] border border-zinc-200/80 dark:border-white/[0.06] nav-pill-track" aria-label="Navigation principale">
+        <div id="nav-slider" class="nav-pill-slider"></div>
+        <button type="button" data-tab="today" class="nav-tab relative z-10 px-3.5 py-1.5 text-xs font-medium rounded-lg flex items-center gap-1.5 transition-colors">
+          <i data-lucide="layout-dashboard" class="w-3.5 h-3.5"></i>
+          <span>Aujourd'hui</span>
+        </button>
+        <button type="button" data-tab="agenda" class="nav-tab relative z-10 px-3.5 py-1.5 text-xs font-medium rounded-lg flex items-center gap-1.5 transition-colors">
+          <i data-lucide="calendar-days" class="w-3.5 h-3.5"></i>
+          <span>Agenda</span>
+        </button>
+        <button type="button" data-tab="habits" class="nav-tab relative z-10 px-3.5 py-1.5 text-xs font-medium rounded-lg flex items-center gap-1.5 transition-colors">
+          <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>
+          <span>Habitudes</span>
+        </button>
+        <button type="button" data-tab="analytics" class="nav-tab relative z-10 px-3.5 py-1.5 text-xs font-medium rounded-lg flex items-center gap-1.5 transition-colors">
+          <i data-lucide="bar-chart-3" class="w-3.5 h-3.5"></i>
+          <span>Analytiques</span>
+        </button>
+      </nav>
+
+      <!-- Quick Controls -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button id="btn-motion-toggle" type="button" title="Basculer l'intensité des animations" class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-medium border border-zinc-200 dark:border-white/[0.08] bg-white/70 dark:bg-white/[0.04] hover:bg-zinc-100 dark:hover:bg-white/[0.08] transition-all">
+          <i data-lucide="wind" class="w-3.5 h-3.5 text-indigo-400"></i>
+          <span id="motion-label">Motion: Fluide</span>
+        </button>
+        <button id="btn-theme-toggle" type="button" title="Changer de thème" class="p-1.5 sm:p-2 rounded-lg border border-zinc-200 dark:border-white/[0.08] bg-white/70 dark:bg-white/[0.04] hover:bg-zinc-100 dark:hover:bg-white/[0.08] transition-all">
+          <i id="theme-icon" data-lucide="sun" class="w-4 h-4 text-amber-400"></i>
+        </button>
+        <button id="btn-quick-add" type="button" class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-lg text-xs font-medium bg-indigo-600 hover:bg-indigo-500 text-white shadow-md shadow-indigo-600/25 active:scale-95 transition-all">
+          <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+          <span class="hidden sm:inline">Créer</span>
+        </button>
+      </div>
+    </div>
+
+  </header>
+
+  <!-- Main Content Container -->
+  <main id="app-main" class="max-w-7xl mx-auto px-4 sm:px-6 py-4 sm:py-8 pb-28 md:pb-14">
+    <!-- Dynamic Views Render Here -->
+  </main>
+
+  <!-- Mobile Bottom Navigation Bar -->
+  <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 safe-bottom border-t border-zinc-200/70 dark:border-white/[0.08] bg-white/90 dark:bg-obsidian/90 backdrop-blur-xl px-2 pt-1.5 flex items-center justify-around shadow-[0_-8px_24px_-8px_rgba(0,0,0,0.25)]" aria-label="Navigation mobile">
+    <button type="button" data-tab="today" class="mobile-nav-tab flex-1 py-1.5 rounded-xl text-[11px] font-medium flex flex-col items-center gap-0.5 transition-all active:scale-95">
+      <i data-lucide="layout-dashboard" class="w-4 h-4"></i>
+      <span>Aujourd'hui</span>
+    </button>
+    <button type="button" data-tab="agenda" class="mobile-nav-tab flex-1 py-1.5 rounded-xl text-[11px] font-medium flex flex-col items-center gap-0.5 transition-all active:scale-95">
+      <i data-lucide="calendar-days" class="w-4 h-4"></i>
+      <span>Agenda</span>
+    </button>
+    <button type="button" data-tab="habits" class="mobile-nav-tab flex-1 py-1.5 rounded-xl text-[11px] font-medium flex flex-col items-center gap-0.5 transition-all active:scale-95">
+      <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+      <span>Habitudes</span>
+    </button>
+    <button type="button" data-tab="analytics" class="mobile-nav-tab flex-1 py-1.5 rounded-xl text-[11px] font-medium flex flex-col items-center gap-0.5 transition-all active:scale-95">
+      <i data-lucide="bar-chart-3" class="w-4 h-4"></i>
+      <span>Analytiques</span>
+    </button>
+  </nav>
+
+  <!-- Modal Backdrop & Container -->
+  <div id="modal-root" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/60 backdrop-blur-sm">
+    <div id="modal-card" class="modal-panel w-full max-w-md max-h-[90dvh] overflow-y-auto rounded-2xl glass-card bg-white dark:bg-[#131318] p-5 sm:p-6 shadow-2xl border border-zinc-200 dark:border-white/10">
+      <!-- Modal content injected dynamically -->
+    </div>
+  </div>
+
+  <!-- Toast Stack -->
+  <div id="toast-root" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-xs w-full pointer-events-none"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      // ==========================================
+      // 1. STATE & INITIAL SEED DATA
+      // ==========================================
+      const STORAGE_KEY = 'pulseflow_state_v1';
+
+      function getTodayKey() {
+        const d = new Date();
+        return formatDateKey(d);
+      }
+
+      function formatDateKey(d) {
+        const y = d.getFullYear();
+        const m = String(d.getMonth() + 1).padStart(2, '0');
+        const day = String(d.getDate()).padStart(2, '0');
+        return `${y}-${m}-${day}`;
+      }
+
+      function shiftDateKey(baseKey, offsetDays) {
+        const [y, m, d] = baseKey.split('-').map(Number);
+        const dt = new Date(y, m - 1, d + offsetDays);
+        return formatDateKey(dt);
+      }
+
+      const todayKey = getTodayKey();
+
+      function buildDefaultState() {
+        const yesterday = shiftDateKey(todayKey, -1);
+        const twoDaysAgo = shiftDateKey(todayKey, -2);
+        const threeDaysAgo = shiftDateKey(todayKey, -3);
+        const fourDaysAgo = shiftDateKey(todayKey, -4);
+        const tomorrow = shiftDateKey(todayKey, 1);
+
+        return {
+          activeTab: 'today',
+          habitPeriodFilter: 'all',
+          selectedAgendaDate: todayKey,
+          theme: 'dark',
+          reducedMotion: false,
+          focusTimer: {
+            durationSec: 25 * 60,
+            remainingSec: 25 * 60,
+            running: false,
+            label: 'Deep Work'
+          },
+          habits: [
+            {
+              id: 'hab_1',
+              title: 'Session Trading XAUUSD / US30',
+              category: 'Business',
+              period: 'morning',
+              target: '45 min · Analyse & journal',
+              color: '#F59E0B',
+              icon: 'trending-up',
+              streak: 6,
+              bestStreak: 14,
+              completions: {
+                [fourDaysAgo]: true,
+                [threeDaysAgo]: true,
+                [twoDaysAgo]: true,
+                [yesterday]: true
+              }
+            },
+            {
+              id: 'hab_2',
+              title: 'Mandarin HSK 1 (Pinyin & Tons)',
+              category: 'Apprentissage',
+              period: 'morning',
+              target: '20 min · Audio + caractères',
+              color: '#8B5CF6',
+              icon: 'languages',
+              streak: 9,
+              bestStreak: 12,
+              completions: {
+                [fourDaysAgo]: true,
+                [threeDaysAgo]: true,
+                [twoDaysAgo]: true,
+                [yesterday]: true
+              }
+            },
+            {
+              id: 'hab_3',
+              title: 'Entraînement Musculation',
+              category: 'Fitness',
+              period: 'afternoon',
+              target: '1h15 · Hypertrophie',
+              color: '#10B981',
+              icon: 'dumbbell',
+              streak: 4,
+              bestStreak: 11,
+              completions: {
+                [threeDaysAgo]: true,
+                [yesterday]: true
+              }
+            },
+            {
+              id: 'hab_4',
+              title: 'Optimisation LinguaBoøt',
+              category: 'Business',
+              period: 'afternoon',
+              target: '1h · Contenu & boutique',
+              color: '#6366F1',
+              icon: 'rocket',
+              streak: 5,
+              bestStreak: 9,
+              completions: {
+                [fourDaysAgo]: true,
+                [twoDaysAgo]: true,
+                [yesterday]: true
+              }
+            },
+            {
+              id: 'hab_5',
+              title: 'Hydratation & Récupération',
+              category: 'Personnel',
+              period: 'evening',
+              target: '2,5 L · Sommeil avant 23h',
+              color: '#06B6D4',
+              icon: 'droplets',
+              streak: 7,
+              bestStreak: 16,
+              completions: {
+                [fourDaysAgo]: true,
+                [threeDaysAgo]: true,
+                [twoDaysAgo]: true,
+                [yesterday]: true
+              }
+            }
+          ],
+          events: [
+            {
+              id: 'evt_1',
+              date: todayKey,
+              start: '08:00',
+              end: '09:00',
+              title: 'Revue Marchés & Niveaux Clés',
+              category: 'Business',
+              location: 'TradingView / MT5',
+              done: true
+            },
+            {
+              id: 'evt_2',
+              date: todayKey,
+              start: '10:00',
+              end: '11:30',
+              title: 'Création Contenu LinguaBoøt',
+              category: 'Business',
+              location: 'Bureau · ProBook',
+              done: false
+            },
+            {
+              id: 'evt_3',
+              date: todayKey,
+              start: '14:00',
+              end: '14:30',
+              title: 'Pratique Mandarin HSK 1',
+              category: 'Apprentissage',
+              location: 'Session Audio',
+              done: false
+            },
+            {
+              id: 'evt_4',
+              date: todayKey,
+              start: '17:30',
+              end: '19:00',
+              title: 'Séance Salle — Pectoraux & Dos',
+              category: 'Fitness',
+              location: 'Salle Abidjan',
+              done: false
+            },
+            {
+              id: 'evt_5',
+              date: todayKey,
+              start: '20:30',
+              end: '21:15',
+              title: 'Planification de la semaine',
+              category: 'Personnel',
+              location: 'Maison',
+              done: false
+            },
+            {
+              id: 'evt_6',
+              date: tomorrow,
+              start: '08:30',
+              end: '09:30',
+              title: 'Session Londres — XAUUSD',
+              category: 'Business',
+              location: 'TradingView',
+              done: false
+            },
+            {
+              id: 'evt_7',
+              date: tomorrow,
+              start: '16:30',
+              end: '18:00',
+              title: 'Séance Jambes & Abdos',
+              category: 'Fitness',
+              location: 'Salle Abidjan',
+              done: false
+            }
+          ]
+        };
+      }
+
+      function loadState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (!raw) return buildDefaultState();
+          const parsed = JSON.parse(raw);
+          const fallback = buildDefaultState();
+          return {
+            ...fallback,
+            ...parsed,
+            focusTimer: { ...fallback.focusTimer, ...(parsed.focusTimer || {}), running: false }
+          };
+        } catch (e) {
+          return buildDefaultState();
+        }
+      }
+
+      let state = loadState();
+      let timerInterval = null;
+      let clockInterval = null;
+      let chartInstances = [];
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch (e) {
+          // Ignore storage quota / sandbox restrictions
+        }
+      }
+
+      // ==========================================
+      // 2. HELPERS & FORMATTING
+      // ==========================================
+      const CATEGORY_META = {
+        Business: { color: '#6366F1', bg: 'bg-indigo-500/15', text: 'text-indigo-400', border: 'border-indigo-500/30' },
+        Fitness: { color: '#10B981', bg: 'bg-emerald-500/15', text: 'text-emerald-400', border: 'border-emerald-500/30' },
+        Apprentissage: { color: '#8B5CF6', bg: 'bg-violet-500/15', text: 'text-violet-400', border: 'border-violet-500/30' },
+        Personnel: { color: '#06B6D4', bg: 'bg-cyan-500/15', text: 'text-cyan-400', border: 'border-cyan-500/30' }
+      };
+
+      const PERIOD_LABELS = {
+        all: 'Toutes',
+        morning: 'Matin',
+        afternoon: 'Après-midi',
+        evening: 'Soir'
+      };
+
+      const WEEKDAYS = [
+        { day: 1, short: 'L', label: 'Lun' },
+        { day: 2, short: 'M', label: 'Mar' },
+        { day: 3, short: 'M', label: 'Mer' },
+        { day: 4, short: 'J', label: 'Jeu' },
+        { day: 5, short: 'V', label: 'Ven' },
+        { day: 6, short: 'S', label: 'Sam' },
+        { day: 0, short: 'D', label: 'Dim' }
+      ];
+
+      function getHabitDays(habit) {
+        return Array.isArray(habit.days) && habit.days.length ? habit.days : [1, 2, 3, 4, 5, 6, 0];
+      }
+
+      function formatHabitFrequency(habit) {
+        const days = getHabitDays(habit);
+        if (days.length === 7) return 'Tous les jours';
+        const sorted = [...days].sort((a, b) => ((a + 6) % 7) - ((b + 6) % 7));
+        if (sorted.length === 5 && sorted.every(d => [1, 2, 3, 4, 5].includes(d))) return 'Lun – Ven';
+        if (sorted.length === 2 && sorted.every(d => [6, 0].includes(d))) return 'Week-end';
+        return sorted.map(d => WEEKDAYS.find(w => w.day === d)?.label || '').join(' · ');
+      }
+
+      function isHabitScheduledOn(habit, dateKey) {
+        const [y, m, d] = dateKey.split('-').map(Number);
+        const dow = new Date(y, m - 1, d).getDay();
+        return getHabitDays(habit).includes(dow);
+      }
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function formatFrenchDate(dateKey) {
+        const [y, m, d] = dateKey.split('-').map(Number);
+        const dt = new Date(y, m - 1, d);
+        return dt.toLocaleDateString('fr-FR', {
+          weekday: 'long',
+          day: 'numeric',
+          month: 'long',
+          year: 'numeric'
+        });
+      }
+
+      function getGreeting() {
+        const h = new Date().getHours();
+        if (h < 12) return 'Bonjour';
+        if (h < 18) return 'Bon après-midi';
+        return 'Bonsoir';
+      }
+
+      function getHabitCompletedToday(habit, dateKey = todayKey) {
+        return Boolean(habit.completions && habit.completions[dateKey]);
+      }
+
+      function computeStreak(habit) {
+        let count = 0;
+        let cursor = getHabitCompletedToday(habit, todayKey) ? todayKey : shiftDateKey(todayKey, -1);
+        for (let i = 0; i < 60; i++) {
+          if (habit.completions && habit.completions[cursor]) {
+            count++;
+            cursor = shiftDateKey(cursor, -1);
+          } else {
+            break;
+          }
+        }
+        return Math.max(count, 0);
+      }
+
+      function timeToMinutes(hhmm) {
+        const [h, m] = hhmm.split(':').map(Number);
+        return (h || 0) * 60 + (m || 0);
+      }
+
+      function formatTimer(sec) {
+        const m = Math.floor(sec / 60);
+        const s = sec % 60;
+        return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+      }
+
+      // ==========================================
+      // 3. TOAST NOTIFICATIONS & CELEBRATION
+      // ==========================================
+      function showToast(message, type = 'info') {
+        const root = document.getElementById('toast-root');
+        if (!root) return;
+        const el = document.createElement('div');
+        const accent = type === 'success'
+          ? 'border-emerald-500/40 text-emerald-300'
+          : type === 'warning'
+            ? 'border-amber-500/40 text-amber-300'
+            : 'border-indigo-500/40 text-indigo-300';
+        el.className = `toast-item pointer-events-auto glass-card bg-zinc-900/95 dark:bg-zinc-900/95 text-white px-4 py-3 rounded-xl border ${accent} shadow-xl flex items-center gap-2.5 text-xs font-medium`;
+        el.innerHTML = `<span class="w-2 h-2 rounded-full ${type === 'success' ? 'bg-emerald-400' : type === 'warning' ? 'bg-amber-400' : 'bg-indigo-400'}"></span><span>${escapeHtml(message)}</span>`;
+        root.appendChild(el);
+        setTimeout(() => {
+          el.style.opacity = '0';
+          el.style.transform = 'translate3d(0, 8px, 0)';
+          el.style.transition = 'all 0.25s ease';
+          setTimeout(() => el.remove(), 260);
+        }, 2600);
+      }
+
+      function triggerConfetti() {
+        if (state.reducedMotion || typeof confetti !== 'function') return;
+        confetti({
+          particleCount: 70,
+          spread: 65,
+          origin: { y: 0.65 },
+          colors: ['#6366F1', '#8B5CF6', '#10B981', '#F59E0B']
+        });
+      }
+
+      // ==========================================
+      // 4. THEME, MOTION & SLIDING NAV PILL
+      // ==========================================
+      function applyThemeAndMotion() {
+        const htmlEl = document.documentElement;
+        if (state.theme === 'dark') {
+          htmlEl.classList.add('dark');
+        } else {
+          htmlEl.classList.remove('dark');
+        }
+        if (state.reducedMotion) {
+          htmlEl.classList.add('reduced-motion');
+        } else {
+          htmlEl.classList.remove('reduced-motion');
+        }
+        const themeIcon = document.getElementById('theme-icon');
+        if (themeIcon) {
+          themeIcon.setAttribute('data-lucide', state.theme === 'dark' ? 'sun' : 'moon');
+        }
+        const motionLabel = document.getElementById('motion-label');
+        if (motionLabel) {
+          motionLabel.textContent = state.reducedMotion ? 'Motion: Réduit' : 'Motion: Fluide';
+        }
+      }
+
+      function updateNavPill() {
+        const nav = document.getElementById('desktop-nav');
+        const slider = document.getElementById('nav-slider');
+        if (!nav || !slider) return;
+        const activeBtn = nav.querySelector(`.nav-tab[data-tab="${state.activeTab}"]`);
+        nav.querySelectorAll('.nav-tab').forEach(btn => {
+          const isActive = btn.dataset.tab === state.activeTab;
+          btn.classList.toggle('text-indigo-600', isActive && state.theme !== 'dark');
+          btn.classList.toggle('dark:text-white', isActive);
+          btn.classList.toggle('text-zinc-500', !isActive);
+          btn.classList.toggle('dark:text-zinc-400', !isActive);
+        });
+        if (activeBtn) {
+          slider.style.width = `${activeBtn.offsetWidth}px`;
+          slider.style.transform = `translateX(${activeBtn.offsetLeft}px)`;
+        }
+        document.querySelectorAll('.mobile-nav-tab').forEach(btn => {
+          const isActive = btn.dataset.tab === state.activeTab;
+          btn.classList.toggle('text-indigo-500', isActive);
+          btn.classList.toggle('bg-indigo-500/10', isActive);
+          btn.classList.toggle('text-zinc-500', !isActive);
+        });
+      }
+
+      // ==========================================
+      // 5. ACTIONS (MUTATE STATE & RE-RENDER)
+      // ==========================================
+      function toggleHabit(habitId, dateKey = todayKey) {
+        const habit = state.habits.find(h => h.id === habitId);
+        if (!habit) return;
+        if (!habit.completions) habit.completions = {};
+        const nextVal = !habit.completions[dateKey];
+        if (nextVal) {
+          habit.completions[dateKey] = true;
+        } else {
+          delete habit.completions[dateKey];
+        }
+        habit.streak = computeStreak(habit);
+        if (habit.streak > (habit.bestStreak || 0)) {
+          habit.bestStreak = habit.streak;
+        }
+        saveState();
+        renderCurrentView(false);
+
+        if (nextVal && dateKey === todayKey) {
+          const allDone = state.habits.length > 0 && state.habits.every(h => getHabitCompletedToday(h, todayKey));
+          if (allDone) {
+            triggerConfetti();
+            showToast('100 % des habitudes complétées aujourd’hui !', 'success');
+          } else {
+            showToast(`"${habit.title}" validée`, 'success');
+          }
+        }
+      }
+
+      function toggleEventDone(eventId) {
+        const evt = state.events.find(e => e.id === eventId);
+        if (!evt) return;
+        evt.done = !evt.done;
+        saveState();
+        renderCurrentView(false);
+        showToast(evt.done ? 'Créneau terminé' : 'Créneau réouvert', evt.done ? 'success' : 'info');
+      }
+
+      function deleteHabit(habitId) {
+        state.habits = state.habits.filter(h => h.id !== habitId);
+        saveState();
+        closeModal();
+        renderCurrentView(false);
+        showToast('Habitude supprimée', 'warning');
+      }
+
+      function deleteEvent(eventId) {
+        state.events = state.events.filter(e => e.id !== eventId);
+        saveState();
+        closeModal();
+        renderCurrentView(false);
+        showToast('Créneau supprimé', 'warning');
+      }
+
+      // Focus Timer
+      function toggleFocusTimer() {
+        state.focusTimer.running = !state.focusTimer.running;
+        if (state.focusTimer.running) {
+          clearInterval(timerInterval);
+          timerInterval = setInterval(() => {
+            if (state.focusTimer.remainingSec > 0) {
+              state.focusTimer.remainingSec -= 1;
+              const el = document.getElementById('focus-clock-display');
+              const bar = document.getElementById('focus-progress-bar');
+              if (el) el.textContent = formatTimer(state.focusTimer.remainingSec);
+              if (bar) {
+                const pct = ((state.focusTimer.durationSec - state.focusTimer.remainingSec) / state.focusTimer.durationSec) * 100;
+                bar.style.width = `${pct}%`;
+              }
+            } else {
+              state.focusTimer.running = false;
+              clearInterval(timerInterval);
+              triggerConfetti();
+              showToast('Session Focus terminée !', 'success');
+              renderCurrentView(false);
+            }
+          }, 1000);
+        } else {
+          clearInterval(timerInterval);
+        }
+        saveState();
+        renderCurrentView(false);
+      }
+
+      function resetFocusTimer() {
+        clearInterval(timerInterval);
+        state.focusTimer.running = false;
+        state.focusTimer.remainingSec = state.focusTimer.durationSec;
+        saveState();
+        renderCurrentView(false);
+      }
+
+      // ==========================================
+      // 6. MODALS (HABIT & EVENT CRUD)
+      // ==========================================
+      function openModal(html) {
+        const root = document.getElementById('modal-root');
+        const card = document.getElementById('modal-card');
+        if (!root || !card) return;
+        card.innerHTML = html;
+        root.classList.remove('hidden');
+        root.classList.add('flex');
+        if (window.lucide) lucide.createIcons();
+      }
+
+      function closeModal() {
+        const root = document.getElementById('modal-root');
+        if (!root) return;
+        root.classList.add('hidden');
+        root.classList.remove('flex');
+      }
+
+      function openChoiceModal() {
+        openModal(`
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="text-base font-semibold">Nouvel élément</h3>
+            <button type="button" data-close-modal class="p-1.5 rounded-lg hover:bg-zinc-100 dark:hover:bg-white/10">
+              <i data-lucide="x" class="w-4 h-4"></i>
+            </button>
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <button type="button" id="choice-new-habit" class="p-4 rounded-xl border border-zinc-200 dark:border-white/10 hover:border-indigo-500/50 hover:bg-indigo-500/10 transition-all text-left group">
+              <div class="w-9 h-9 rounded-lg bg-indigo-500/15 text-indigo-400 flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
+                <i data-lucide="check-circle-2" class="w-5 h-5"></i>
+              </div>
+              <div class="font-medium text-sm">Nouvelle habitude</div>
+              <div class="text-xs text-zinc-500 dark:text-zinc-400 mt-0.5">Routine quotidienne &amp; série</div>
+            </button>
+            <button type="button" id="choice-new-event" class="p-4 rounded-xl border border-zinc-200 dark:border-white/10 hover:border-emerald-500/50 hover:bg-emerald-500/10 transition-all text-left group">
+              <div class="w-9 h-9 rounded-lg bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-3 group-hover:scale-110 transition-transform">
+                <i data-lucide="calendar-plus" class="w-5 h-5"></i>
+              </div>
+              <div class="font-medium text-sm">Nouveau créneau</div>
+              <div class="text-xs text-zinc-500 dark:text-zinc-400 mt-0.5">Bloc horaire dans l'agenda</div>
+            </button>
+          </div>
+        `);
+        document.getElementById('choice-new-habit')?.addEventListener('click', () => openHabitModal());
+        document.getElementById('choice-new-event')?.addEventListener('click', () => openEventModal());
+      }
+
+      function openHabitModal(habitId = null) {
+        const existing = habitId ? state.habits.find(h => h.id === habitId) : null;
+        openModal(`
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="text-base font-semibold">${existing ? 'Modifier l’habitude' : 'Nouvelle habitude'}</h3>
+            <button type="button" data-close-modal class="p-1.5 rounded-lg hover:bg-zinc-100 dark:hover:bg-white/10">
+              <i data-lucide="x" class="w-4 h-4"></i>
+            </button>
+          </div>
+          <form id="habit-form" class="space-y-3.5">
+            <div>
+              <label class="block text-xs font-medium text-zinc-500 dark:text-zinc-400 mb-1">Nom de l’habitude</label>
+              <input name="title" required value="${escapeHtml(existing?.title || '')}" placeholder="Ex : Lecture 20 pages" class="w-full px-3 py-2 rounded-xl text-sm bg-zinc-100 dark:bg-white/[0.05] border border-zinc-200 dark:border-white/10 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-zinc-500 dark:text-zinc-400 mb-1">Objectif / Détail</label>
+              <input name="target" value="${escapeHtml(existing?.target || '')}" placeholder="Ex : 30 min · Sans distraction" class="w-full px-3 py-2 rounded-xl text-sm bg-zinc-100 dark:bg-white/[0.05] border border-zinc-200 dark:border-white/10 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-medium text-zinc-500 dark:text-zinc-400 mb-1">Catégorie</label>
+                <select name="category" class="w-full px-3 py-2 rounded-xl text-sm bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-white/10 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                  ${Object.keys(CATEGORY_META).map(cat => `<option value="${cat}" ${existing?.category === cat ? 'selected' : ''}>${cat}</option>`).join('')}
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-zinc-500 dark:text-zinc-400 mb-1">Moment</label>
+                <select name="period" class="w-full px-3 py-2 rounded-xl text-sm bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-white/10 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                  <option value="morning" ${existing?.period === 'morning' ? 'selected' : ''}>Matin</option>
+                  <option value="afternoon" ${existing?.period === 'afternoon' ? 'selected' : ''}>Après-midi</option>
+                  <option value="evening" ${existing?.period === 'evening' ? 'selected' : ''}>Soir</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-zinc-500 dark:text-zinc-400 mb-1">Fréquence</label>
+              <select id="habit-frequency-select" name="frequency" class="w-full px-3 py-2 rounded-xl text-sm bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-white/10 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                <option value="daily">Tous les jours</option>
+                <option value="weekdays">Jours de semaine (Lun – Ven)</option>
+                <option value="weekends">Week-end (Sam – Dim)</option>
+                <option value="custom">Jours personnalisés</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-zinc-500 dark:text-zinc-400 mb-1.5">Jours de la semaine</label>
+              <div id="habit-days-picker" class="grid grid-cols-7 gap-1.5">
+                ${WEEKDAYS.map(w => `
+                  <button type="button" data-pick-day="${w.day}" title="${w.label}" class="day-pick-btn h-9 rounded-xl text-xs font-semibold border transition-all active:scale-90">${w.short}</button>
+                `).join('')}
+              </div>
+            </div>
+            <div class="flex items-center justify-between pt-2 gap-2">
+              ${existing ? `<button type="button" id="btn-delete-habit" class="px-3 py-2 rounded-xl text-xs font-medium text-rose-400 hover:bg-rose-500/10 transition-colors">Supprimer</button>` : '<div></div>'}
+              <div class="flex items-center gap-2">
+                <button type="button" data-close-modal class="px-3.5 py-2 rounded-xl text-xs font-medium bg-zinc-100 dark:bg-white/[0.06] hover:bg-zinc-200 dark:hover:bg-white/10">Annuler</button>
+                <button type="submit" class="px-4 py-2 rounded-xl text-xs font-medium bg-indigo-600 hover:bg-indigo-500 text-white shadow-md shadow-indigo-600/25">Enregistrer</button>
+              </div>
+            </div>
+          </form>
+        `);
+
+        let selectedDays = existing ? [...getHabitDays(existing)] : [1, 2, 3, 4, 5, 6, 0];
+        const freqSelect = document.getElementById('habit-frequency-select');
+        const dayBtns = Array.from(document.querySelectorAll('[data-pick-day]'));
+
+        function detectFrequencyFromDays(days) {
+          if (days.length === 7) return 'daily';
+          if (days.length === 5 && [1, 2, 3, 4, 5].every(d => days.includes(d))) return 'weekdays';
+          if (days.length === 2 && [6, 0].every(d => days.includes(d))) return 'weekends';
+          return 'custom';
+        }
+
+        function syncDayPickerUI(updateSelect = true) {
+          dayBtns.forEach(btn => {
+            const d = Number(btn.dataset.pickDay);
+            const active = selectedDays.includes(d);
+            btn.classList.toggle('bg-indigo-600', active);
+            btn.classList.toggle('border-indigo-500', active);
+            btn.classList.toggle('text-white', active);
+            btn.classList.toggle('shadow-sm', active);
+            btn.classList.toggle('bg-zinc-100', !active);
+            btn.classList.toggle('dark:bg-white/[0.04]', !active);
+            btn.classList.toggle('border-zinc-200', !active);
+            btn.classList.toggle('dark:border-white/10', !active);
+            btn.classList.toggle('text-zinc-500', !active);
+          });
+          if (updateSelect && freqSelect) {
+            freqSelect.value = detectFrequencyFromDays(selectedDays);
+          }
+        }
+
+        if (freqSelect) {
+          freqSelect.value = existing?.frequency || detectFrequencyFromDays(selectedDays);
+          freqSelect.addEventListener('change', () => {
+            const v = freqSelect.value;
+            if (v === 'daily') selectedDays = [1, 2, 3, 4, 5, 6, 0];
+            else if (v === 'weekdays') selectedDays = [1, 2, 3, 4, 5];
+            else if (v === 'weekends') selectedDays = [6, 0];
+            syncDayPickerUI(false);
+          });
+        }
+
+        dayBtns.forEach(btn => {
+          btn.addEventListener('click', () => {
+            const d = Number(btn.dataset.pickDay);
+            if (selectedDays.includes(d)) {
+              if (selectedDays.length === 1) {
+                showToast('Sélectionnez au moins un jour', 'warning');
+                return;
+              }
+              selectedDays = selectedDays.filter(x => x !== d);
+            } else {
+              selectedDays.push(d);
+            }
+            syncDayPickerUI(true);
+          });
+        });
+
+        syncDayPickerUI(true);
+
+        document.getElementById('btn-delete-habit')?.addEventListener('click', () => deleteHabit(existing.id));
+        document.getElementById('habit-form')?.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const fd = new FormData(e.target);
+          const category = fd.get('category');
+          const frequency = fd.get('frequency') || detectFrequencyFromDays(selectedDays);
+          const color = CATEGORY_META[category]?.color || '#6366F1';
+          const iconMap = { Business: 'briefcase', Fitness: 'dumbbell', Apprentissage: 'book-open', Personnel: 'sparkles' };
+          if (existing) {
+            existing.title = fd.get('title').trim();
+            existing.target = fd.get('target').trim() || 'Quotidien';
+            existing.category = category;
+            existing.period = fd.get('period');
+            existing.frequency = frequency;
+            existing.days = [...selectedDays];
+            existing.color = color;
+            existing.icon = iconMap[category] || 'check-circle-2';
+            showToast('Habitude mise à jour', 'success');
+          } else {
+            state.habits.push({
+              id: 'hab_' + Date.now(),
+              title: fd.get('title').trim(),
+              target: fd.get('target').trim() || 'Quotidien',
+              category,
+              period: fd.get('period'),
+              frequency,
+              days: [...selectedDays],
+              color,
+              icon: iconMap[category] || 'check-circle-2',
+              streak: 0,
+              bestStreak: 0,
+              completions: {}
+            });
+            showToast('Nouvelle habitude créée', 'success');
+          }
+          saveState();
+          closeModal();
+          renderCurrentView(false);
+        });
+      }
+
+      function openEventModal(eventId = null, defaultDate = null) {
+        const existing = eventId ? state.events.find(e => e.id === eventId) : null;
+        const dateVal = existing?.date || defaultDate || state.selectedAgendaDate || todayKey;
+        openModal(`
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="text-base font-semibold">${existing ? 'Modifier le créneau' : 'Nouveau créneau'}</h3>
+            <button type="button" data-close-modal class="p-1.5 rounded-lg hover:bg-zinc-100 dark:hover:bg-white/10">
+              <i data-lucide="x" class="w-4 h-4"></i>
+            </button>
+          </div>
+          <form id="event-form" class="space-y-3.5">
+            <div>
+              <label class="block text-xs font-medium text-zinc-500 dark:text-zinc-400 mb-1">Titre</label>
+              <input name="title" required value="${escapeHtml(existing?.title || '')}" placeholder="Ex : Réunion stratégique" class="w-full px-3 py-2 rounded-xl text-sm bg-zinc-100 dark:bg-white/[0.05] border border-zinc-200 dark:border-white/10 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+            </div>
+            <div class="grid grid-cols-3 gap-2.5">
+              <div class="col-span-3 sm:col-span-1">
+                <label class="block text-xs font-medium text-zinc-500 dark:text-zinc-400 mb-1">Date</label>
+                <input type="date" name="date" required value="${escapeHtml(dateVal)}" class="w-full px-2.5 py-2 rounded-xl text-xs bg-zinc-100 dark:bg-white/[0.05] border border-zinc-200 dark:border-white/10 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-zinc-500 dark:text-zinc-400 mb-1">Début</label>
+                <input type="time" name="start" required value="${escapeHtml(existing?.start || '09:00')}" class="w-full px-2.5 py-2 rounded-xl text-xs bg-zinc-100 dark:bg-white/[0.05] border border-zinc-200 dark:border-white/10 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-zinc-500 dark:text-zinc-400 mb-1">Fin</label>
+                <input type="time" name="end" required value="${escapeHtml(existing?.end || '10:00')}" class="w-full px-2.5 py-2 rounded-xl text-xs bg-zinc-100 dark:bg-white/[0.05] border border-zinc-200 dark:border-white/10 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs font-medium text-zinc-500 dark:text-zinc-400 mb-1">Catégorie</label>
+                <select name="category" class="w-full px-3 py-2 rounded-xl text-sm bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-white/10 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                  ${Object.keys(CATEGORY_META).map(cat => `<option value="${cat}" ${existing?.category === cat ? 'selected' : ''}>${cat}</option>`).join('')}
+                </select>
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-zinc-500 dark:text-zinc-400 mb-1">Lieu / Outil</label>
+                <input name="location" value="${escapeHtml(existing?.location || '')}" placeholder="Ex : Bureau / Zoom" class="w-full px-3 py-2 rounded-xl text-sm bg-zinc-100 dark:bg-white/[0.05] border border-zinc-200 dark:border-white/10 focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+              </div>
+            </div>
+            <div class="flex items-center justify-between pt-2 gap-2">
+              ${existing ? `<button type="button" id="btn-delete-event" class="px-3 py-2 rounded-xl text-xs font-medium text-rose-400 hover:bg-rose-500/10 transition-colors">Supprimer</button>` : '<div></div>'}
+              <div class="flex items-center gap-2">
+                <button type="button" data-close-modal class="px-3.5 py-2 rounded-xl text-xs font-medium bg-zinc-100 dark:bg-white/[0.06] hover:bg-zinc-200 dark:hover:bg-white/10">Annuler</button>
+                <button type="submit" class="px-4 py-2 rounded-xl text-xs font-medium bg-indigo-600 hover:bg-indigo-500 text-white shadow-md shadow-indigo-600/25">Enregistrer</button>
+              </div>
+            </div>
+          </form>
+        `);
+
+        document.getElementById('btn-delete-event')?.addEventListener('click', () => deleteEvent(existing.id));
+        document.getElementById('event-form')?.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const fd = new FormData(e.target);
+          const start = fd.get('start');
+          const end = fd.get('end');
+          if (timeToMinutes(end) <= timeToMinutes(start)) {
+            showToast('L’heure de fin doit être après le début', 'warning');
+            return;
+          }
+          if (existing) {
+            existing.title = fd.get('title').trim();
+            existing.date = fd.get('date');
+            existing.start = start;
+            existing.end = end;
+            existing.category = fd.get('category');
+            existing.location = fd.get('location').trim() || 'Non précisé';
+            showToast('Créneau mis à jour', 'success');
+          } else {
+            state.events.push({
+              id: 'evt_' + Date.now(),
+              title: fd.get('title').trim(),
+              date: fd.get('date'),
+              start,
+              end,
+              category: fd.get('category'),
+              location: fd.get('location').trim() || 'Non précisé',
+              done: false
+            });
+            showToast('Créneau ajouté à l’agenda', 'success');
+          }
+          saveState();
+          closeModal();
+          renderCurrentView(false);
+        });
+      }
+
+      // ==========================================
+      // 7. VIEW RENDERERS
+      // ==========================================
+      function destroyCharts() {
+        chartInstances.forEach(ch => ch.destroy());
+        chartInstances = [];
+      }
+
+      function renderTodayView(animate = true) {
+        const totalHabits = state.habits.length;
+        const doneHabits = state.habits.filter(h => getHabitCompletedToday(h, todayKey)).length;
+        const habitPct = totalHabits ? Math.round((doneHabits / totalHabits) * 100) : 0;
+
+        const todayEvents = state.events
+          .filter(e => e.date === todayKey)
+          .sort((a, b) => timeToMinutes(a.start) - timeToMinutes(b.start));
+        const doneEvents = todayEvents.filter(e => e.done).length;
+
+        const maxStreak = state.habits.reduce((acc, h) => Math.max(acc, computeStreak(h)), 0);
+
+        const radius = 34;
+        const circumference = 2 * Math.PI * radius;
+        const dashOffset = circumference - (habitPct / 100) * circumference;
+
+        const filteredHabits = state.habitPeriodFilter === 'all'
+          ? state.habits
+          : state.habits.filter(h => h.period === state.habitPeriodFilter);
+
+        const now = new Date();
+        const nowMinutes = now.getHours() * 60 + now.getMinutes();
+
+        const focusPct = ((state.focusTimer.durationSec - state.focusTimer.remainingSec) / state.focusTimer.durationSec) * 100;
+
+        const staggerClass = animate ? 'motion-enter' : '';
+
+        return `
+          <div class="space-y-6 ${animate ? 'view-animate' : ''}">
+            <!-- Hero Summary Strip -->
+            <section class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+              <div class="lg:col-span-8 glass-card rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-5 ${staggerClass}" style="--stagger:0">
+                <div class="space-y-1.5">
+                  <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full text-[11px] font-medium bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
+                    <span class="w-1.5 h-1.5 rounded-full bg-indigo-400 animate-pulse"></span>
+                    <span class="capitalize">${escapeHtml(formatFrenchDate(todayKey))}</span>
+                  </div>
+                  <h1 class="text-xl sm:text-2xl font-bold tracking-tight">${getGreeting()}, Dilan</h1>
+                  <p class="text-xs sm:text-sm text-zinc-500 dark:text-zinc-400">
+                    <span class="font-semibold text-zinc-800 dark:text-zinc-200">${doneHabits}/${totalHabits}</span> habitudes validées et
+                    <span class="font-semibold text-zinc-800 dark:text-zinc-200">${doneEvents}/${todayEvents.length}</span> créneaux terminés.
+                  </p>
+                </div>
+
+                <!-- Animated Progress Ring & Streak -->
+                <div class="flex items-center gap-5 shrink-0">
+                  <div class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl bg-amber-500/10 border border-amber-500/20">
+                    <i data-lucide="flame" class="w-5 h-5 text-amber-400"></i>
+                    <div>
+                      <div class="text-base font-bold font-mono leading-none">${maxStreak} j</div>
+                      <div class="text-[11px] text-zinc-500 dark:text-zinc-400 mt-0.5">Meilleure série</div>
+                    </div>
+                  </div>
+                  <div class="relative w-20 h-20 flex items-center justify-center">
+                    <svg class="w-20 h-20 -rotate-90" viewBox="0 0 80 80">
+                      <circle cx="40" cy="40" r="${radius}" fill="none" stroke="currentColor" stroke-width="6" class="text-zinc-200 dark:text-white/10" />
+                      <circle cx="40" cy="40" r="${radius}" fill="none" stroke="url(#ringGrad)" stroke-width="6" stroke-linecap="round"
+                        stroke-dasharray="${circumference}" stroke-dashoffset="${dashOffset}" class="ring-progress-circle" />
+                      <defs>
+                        <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                          <stop offset="0%" stop-color="#6366F1" />
+                          <stop offset="100%" stop-color="#10B981" />
+                        </linearGradient>
+                      </defs>
+                    </svg>
+                    <div class="absolute inset-0 flex flex-col items-center justify-center">
+                      <span class="text-sm font-bold font-mono">${habitPct}%</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Focus Timer Mini Widget -->
+              <div class="lg:col-span-4 glass-card rounded-2xl p-5 flex flex-col justify-between ${staggerClass}" style="--stagger:1">
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full ${state.focusTimer.running ? 'bg-emerald-400 animate-pulse' : 'bg-zinc-400'}"></span>
+                    <span class="text-xs font-semibold uppercase tracking-wider text-zinc-500 dark:text-zinc-400">Mode Focus</span>
+                  </div>
+                  <span id="live-clock-chip" class="text-xs font-mono text-zinc-500 dark:text-zinc-400">${now.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })}</span>
+                </div>
+                <div class="my-3 flex items-baseline justify-between">
+                  <span id="focus-clock-display" class="text-3xl font-bold font-mono tracking-tight">${formatTimer(state.focusTimer.remainingSec)}</span>
+                  <div class="flex items-center gap-1 sm:gap-1.5 flex-wrap">
+                    <button id="btn-focus-toggle" type="button" class="px-3 py-1.5 rounded-lg text-xs font-medium bg-indigo-600 hover:bg-indigo-500 text-white active:scale-95 transition-all">
+                      ${state.focusTimer.running ? 'Pause' : 'Démarrer'}
+                    </button>
+                    <button id="btn-focus-reset" type="button" title="Réinitialiser" class="p-1.5 rounded-lg border border-zinc-200 dark:border-white/10 hover:bg-zinc-100 dark:hover:bg-white/10 transition-colors">
+                      <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+                    </button>
+                  </div>
+                </div>
+                <div class="h-1.5 w-full rounded-full bg-zinc-200 dark:bg-white/10 overflow-hidden">
+                  <div id="focus-progress-bar" class="h-full bg-gradient-to-r from-indigo-500 to-emerald-400 transition-all duration-500" style="width: ${focusPct}%"></div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Main 2-Column Workspace -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+              <!-- Left: Habits Checklist -->
+              <section class="lg:col-span-7 space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                  <div class="flex items-center gap-2">
+                    <h2 class="text-base font-semibold tracking-tight">Habitudes du jour</h2>
+                    <span class="text-xs px-2 py-0.5 rounded-full bg-zinc-200/70 dark:bg-white/[0.07] font-mono">${doneHabits}/${totalHabits}</span>
+                  </div>
+                  <div class="flex items-center gap-1 p-1 rounded-xl bg-zinc-100 dark:bg-white/[0.04] border border-zinc-200/70 dark:border-white/[0.06] max-w-full overflow-x-auto">
+                    ${Object.entries(PERIOD_LABELS).map(([key, label]) => `
+                      <button type="button" data-period-filter="${key}" class="px-2.5 py-1 rounded-lg text-xs font-medium transition-all ${state.habitPeriodFilter === key ? 'bg-indigo-600 text-white shadow-sm' : 'text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-white'}">${label}</button>
+                    `).join('')}
+                  </div>
+                </div>
+
+                <div class="space-y-2.5">
+                  ${filteredHabits.length === 0 ? `
+                    <div class="glass-card rounded-2xl p-8 text-center text-sm text-zinc-500 dark:text-zinc-400">
+                      Aucune habitude pour ce moment de la journée.
+                    </div>
+                  ` : filteredHabits.map((habit, idx) => {
+                    const checked = getHabitCompletedToday(habit, todayKey);
+                    const streak = computeStreak(habit);
+                    const catMeta = CATEGORY_META[habit.category] || CATEGORY_META.Business;
+                    const dots = [-4, -3, -2, -1, 0].map(offset => {
+                      const dk = shiftDateKey(todayKey, offset);
+                      const ok = getHabitCompletedToday(habit, dk);
+                      return `<span class="w-1.5 h-1.5 rounded-full ${ok ? 'bg-emerald-400' : 'bg-zinc-300 dark:bg-white/15'}" title="${dk}"></span>`;
+                    }).join('');
+                    return `
+                      <div class="glass-card glass-card-interactive rounded-2xl p-3.5 sm:p-4 flex items-center justify-between gap-2.5 sm:gap-3 ${staggerClass} ${checked ? 'border-emerald-500/30' : ''}" style="--stagger:${idx + 2}">
+                        <div class="flex items-start sm:items-center gap-3 min-w-0 flex-1">
+                          <button type="button" data-toggle-habit="${habit.id}" aria-label="Valider ${escapeHtml(habit.title)}"
+                            class="habit-check-btn w-8 h-8 sm:w-9 sm:h-9 mt-0.5 sm:mt-0 rounded-xl border flex items-center justify-center shrink-0 ${checked ? 'is-checked bg-emerald-500 border-emerald-400 text-white shadow-md shadow-emerald-500/25' : 'border-zinc-300 dark:border-white/15 bg-white/50 dark:bg-white/[0.03] hover:border-indigo-400'}">
+                            <svg class="check-svg w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                              <path d="M5 13l4 4L19 7"></path>
+                            </svg>
+                          </button>
+                          <div class="min-w-0 flex-1">
+                            <div class="flex items-center gap-1.5 sm:gap-2 flex-wrap">
+                              <span class="font-medium text-[13px] sm:text-sm leading-snug break-words ${checked ? 'line-through text-zinc-400 dark:text-zinc-500' : ''}">${escapeHtml(habit.title)}</span>
+                              <span class="text-[10px] font-medium px-2 py-0.5 rounded-full shrink-0 ${catMeta.bg} ${catMeta.text}">${escapeHtml(habit.category)}</span>
+                            </div>
+                            <div class="flex items-center gap-2 mt-1 text-xs text-zinc-500 dark:text-zinc-400 flex-wrap">
+                              <span class="leading-snug">${escapeHtml(habit.target)}</span>
+                              <span class="text-[10px] px-1.5 py-0.5 rounded bg-zinc-200/70 dark:bg-white/[0.06] text-zinc-600 dark:text-zinc-300 font-medium">${escapeHtml(formatHabitFrequency(habit))}</span>
+                              ${!isHabitScheduledOn(habit, todayKey) ? '<span class="text-[10px] px-1.5 py-0.5 rounded bg-zinc-500/10 text-zinc-400">Repos</span>' : ''}
+                              <span class="hidden sm:inline-flex items-center gap-1">${dots}</span>
+                            </div>
+                          </div>
+                        </div>
+                        <div class="flex items-center gap-2 shrink-0">
+                          <span class="inline-flex items-center gap-1 px-2 py-1 rounded-lg text-xs font-mono bg-amber-500/10 text-amber-400" title="Série actuelle">
+                            <i data-lucide="flame" class="w-3.5 h-3.5"></i>${streak}
+                          </span>
+                          <button type="button" data-edit-habit="${habit.id}" title="Modifier" class="p-1.5 rounded-lg text-zinc-400 hover:text-zinc-700 dark:hover:text-white hover:bg-zinc-100 dark:hover:bg-white/10 transition-colors">
+                            <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i>
+                          </button>
+                        </div>
+                      </div>
+                    `;
+                  }).join('')}
+                </div>
+              </section>
+
+              <!-- Right: Today's Timeline Agenda -->
+              <section class="lg:col-span-5 space-y-4">
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center gap-2">
+                    <h2 class="text-base font-semibold tracking-tight">Agenda du jour</h2>
+                    <span class="text-xs px-2 py-0.5 rounded-full bg-zinc-200/70 dark:bg-white/[0.07] font-mono">${todayEvents.length}</span>
+                  </div>
+                  <button type="button" id="btn-add-event-inline" class="text-xs font-medium text-indigo-400 hover:text-indigo-300 inline-flex items-center gap-1">
+                    <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                    <span>Ajouter</span>
+                  </button>
+                </div>
+
+                <div class="glass-card rounded-2xl p-4 space-y-3 ${staggerClass}" style="--stagger:3">
+                  ${todayEvents.length === 0 ? `
+                    <div class="py-8 text-center text-sm text-zinc-500 dark:text-zinc-400">
+                      Aucun créneau planifié aujourd’hui.
+                    </div>
+                  ` : todayEvents.map((evt) => {
+                    const catMeta = CATEGORY_META[evt.category] || CATEGORY_META.Business;
+                    const startM = timeToMinutes(evt.start);
+                    const endM = timeToMinutes(evt.end);
+                    const isCurrent = nowMinutes >= startM && nowMinutes <= endM;
+                    return `
+                      <div class="relative pl-4 border-l-2 ${isCurrent ? 'border-indigo-500' : 'border-zinc-200 dark:border-white/10'} transition-all">
+                        ${isCurrent ? `<span class="live-dot absolute -left-[5px] top-3 w-2 h-2 rounded-full bg-indigo-500"></span>` : ''}
+                        <div class="p-3 rounded-xl border ${evt.done ? 'opacity-60 border-zinc-200/60 dark:border-white/[0.05]' : 'border-zinc-200/80 dark:border-white/[0.08] bg-white/40 dark:bg-white/[0.02] hover:bg-white/70 dark:hover:bg-white/[0.05]'} transition-all flex items-start justify-between gap-2.5">
+                          <div class="min-w-0">
+                            <div class="flex items-center gap-2 text-[11px] font-mono text-zinc-500 dark:text-zinc-400">
+                              <span>${escapeHtml(evt.start)} – ${escapeHtml(evt.end)}</span>
+                              ${isCurrent ? '<span class="px-1.5 py-0.5 rounded bg-indigo-500/20 text-indigo-400 font-sans font-semibold text-[10px]">En cours</span>' : ''}
+                            </div>
+                            <div class="font-medium text-sm mt-0.5 ${evt.done ? 'line-through' : ''}">${escapeHtml(evt.title)}</div>
+                            <div class="flex items-center gap-2 mt-1.5">
+                              <span class="text-[10px] font-medium px-2 py-0.5 rounded-full ${catMeta.bg} ${catMeta.text}">${escapeHtml(evt.category)}</span>
+                              <span class="text-[11px] text-zinc-500 dark:text-zinc-400 flex items-center gap-1 break-words">
+                                <i data-lucide="map-pin" class="w-3 h-3 shrink-0"></i><span>${escapeHtml(evt.location)}</span>
+                              </span>
+                            </div>
+                          </div>
+                          <div class="flex items-center gap-1 shrink-0">
+                            <button type="button" data-toggle-event="${evt.id}" title="Terminer" class="p-1.5 rounded-lg ${evt.done ? 'text-emerald-400 bg-emerald-500/15' : 'text-zinc-400 hover:text-emerald-400 hover:bg-emerald-500/10'} transition-colors">
+                              <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                            </button>
+                            <button type="button" data-edit-event="${evt.id}" title="Modifier" class="p-1.5 rounded-lg text-zinc-400 hover:text-white hover:bg-white/10 transition-colors">
+                              <i data-lucide="pencil" class="w-3.5 h-3.5"></i>
+                            </button>
+                          </div>
+                        </div>
+                      </div>
+                    `;
+                  }).join('')}
+                </div>
+              </section>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderAgendaView(animate = true) {
+        const weekDays = Array.from({ length: 7 }, (_, i) => shiftDateKey(todayKey, i - 1));
+        const selectedEvents = state.events
+          .filter(e => e.date === state.selectedAgendaDate)
+          .sort((a, b) => timeToMinutes(a.start) - timeToMinutes(b.start));
+
+        return `
+          <div class="space-y-6 ${animate ? 'view-animate' : ''}">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h1 class="text-xl font-bold tracking-tight">Agenda hebdomadaire</h1>
+                <p class="text-xs text-zinc-500 dark:text-zinc-400 capitalize">${escapeHtml(formatFrenchDate(state.selectedAgendaDate))}</p>
+              </div>
+              <button type="button" id="btn-agenda-new-event" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-medium bg-indigo-600 hover:bg-indigo-500 text-white shadow-md shadow-indigo-600/25 active:scale-95 transition-all">
+                <i data-lucide="calendar-plus" class="w-3.5 h-3.5"></i>
+                <span>Planifier un créneau</span>
+              </button>
+            </div>
+
+            <!-- 7-Day Selector Strip -->
+            <div class="grid grid-cols-7 gap-1 sm:gap-2">
+              ${weekDays.map(dk => {
+                const [y, m, d] = dk.split('-').map(Number);
+                const dt = new Date(y, m - 1, d);
+                const dayShort = dt.toLocaleDateString('fr-FR', { weekday: 'short' }).replace('.', '');
+                const isSelected = dk === state.selectedAgendaDate;
+                const isToday = dk === todayKey;
+                const count = state.events.filter(e => e.date === dk).length;
+                return `
+                  <button type="button" data-select-date="${dk}" class="glass-card rounded-xl py-2 sm:py-3 px-1 sm:px-2 flex flex-col items-center gap-1 transition-all min-w-0 ${isSelected ? 'border-indigo-500 bg-indigo-500/15 ring-1 ring-indigo-500/40 scale-[1.02]' : 'hover:border-white/20'}">
+                    <span class="text-[11px] uppercase text-zinc-500 dark:text-zinc-400">${dayShort}</span>
+                    <span class="text-base font-bold font-mono ${isToday ? 'text-indigo-400' : ''}">${d}</span>
+                    <div class="flex items-center gap-0.5 h-2">
+                      ${Array.from({ length: Math.min(count, 3) }).map(() => `<span class="w-1.5 h-1.5 rounded-full bg-indigo-400"></span>`).join('')}
+                    </div>
+                  </button>
+                `;
+              }).join('')}
+            </div>
+
+            <!-- Selected Day Schedule -->
+            <div class="glass-card rounded-2xl p-5 space-y-3">
+              ${selectedEvents.length === 0 ? `
+                <div class="py-12 text-center space-y-2">
+                  <p class="text-sm text-zinc-500 dark:text-zinc-400">Aucun créneau prévu pour cette journée.</p>
+                  <button type="button" id="btn-empty-add-event" class="text-xs font-medium text-indigo-400 hover:underline">+ Ajouter un créneau</button>
+                </div>
+              ` : selectedEvents.map((evt, idx) => {
+                const catMeta = CATEGORY_META[evt.category] || CATEGORY_META.Business;
+                return `
+                  <div class="glass-card-interactive rounded-xl p-4 border border-zinc-200/80 dark:border-white/[0.08] flex flex-col sm:flex-row sm:items-center justify-between gap-3 ${animate ? 'motion-enter' : ''}" style="--stagger:${idx}">
+                    <div class="flex items-start sm:items-center gap-4">
+                      <div class="px-3 py-2 rounded-xl bg-zinc-100 dark:bg-white/[0.05] font-mono text-xs font-semibold shrink-0">
+                        ${escapeHtml(evt.start)} – ${escapeHtml(evt.end)}
+                      </div>
+                      <div>
+                        <div class="font-semibold text-sm ${evt.done ? 'line-through opacity-60' : ''}">${escapeHtml(evt.title)}</div>
+                        <div class="flex items-center gap-2 mt-1 text-xs text-zinc-500 dark:text-zinc-400">
+                          <span class="px-2 py-0.5 rounded-full text-[10px] font-medium ${catMeta.bg} ${catMeta.text}">${escapeHtml(evt.category)}</span>
+                          <span>${escapeHtml(evt.location)}</span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="flex items-center gap-2 self-end sm:self-center">
+                      <button type="button" data-toggle-event="${evt.id}" class="px-3 py-1.5 rounded-lg text-xs font-medium ${evt.done ? 'bg-emerald-500/15 text-emerald-400' : 'bg-zinc-100 dark:bg-white/[0.06] hover:bg-emerald-500/15 hover:text-emerald-400'} transition-colors">
+                        ${evt.done ? 'Terminé' : 'Marquer fait'}
+                      </button>
+                      <button type="button" data-edit-event="${evt.id}" class="p-2 rounded-lg text-zinc-400 hover:text-white hover:bg-white/10 transition-colors">
+                        <i data-lucide="pencil" class="w-3.5 h-3.5"></i>
+                      </button>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      function renderHabitsView(animate = true) {
+        const last10Days = Array.from({ length: 10 }, (_, i) => shiftDateKey(todayKey, i - 9));
+
+        return `
+          <div class="space-y-6 ${animate ? 'view-animate' : ''}">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h1 class="text-xl font-bold tracking-tight">Matrice des habitudes</h1>
+                <p class="text-xs text-zinc-500 dark:text-zinc-400">Cliquez sur n'importe quel jour des 10 derniers jours pour ajuster votre suivi.</p>
+              </div>
+              <button type="button" id="btn-habits-new" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-medium bg-indigo-600 hover:bg-indigo-500 text-white shadow-md shadow-indigo-600/25 active:scale-95 transition-all">
+                <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+                <span>Nouvelle habitude</span>
+              </button>
+            </div>
+
+            <div class="space-y-3">
+              ${state.habits.map((habit, idx) => {
+                const streak = computeStreak(habit);
+                const completedCount = last10Days.filter(dk => getHabitCompletedToday(habit, dk)).length;
+                const rate = Math.round((completedCount / last10Days.length) * 100);
+                const catMeta = CATEGORY_META[habit.category] || CATEGORY_META.Business;
+                return `
+                  <div class="glass-card rounded-2xl p-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4 ${animate ? 'motion-enter' : ''}" style="--stagger:${idx}">
+                    <div class="space-y-1 min-w-0">
+                      <div class="flex items-center gap-2 flex-wrap">
+                        <span class="font-semibold text-sm">${escapeHtml(habit.title)}</span>
+                        <span class="text-[10px] font-medium px-2 py-0.5 rounded-full ${catMeta.bg} ${catMeta.text}">${escapeHtml(habit.category)}</span>
+                      </div>
+                      <div class="flex items-center gap-3 flex-wrap text-xs text-zinc-500 dark:text-zinc-400">
+                        <span>${escapeHtml(habit.target)}</span>
+                        <span class="text-[11px] px-2 py-0.5 rounded-md bg-zinc-200/70 dark:bg-white/[0.06] text-zinc-600 dark:text-zinc-300">${escapeHtml(formatHabitFrequency(habit))}</span>
+                        <span class="font-mono text-amber-400">🔥 Série: ${streak} j</span>
+                        <span class="font-mono text-emerald-400">${rate}% (10 j)</span>
+                      </div>
+                    </div>
+
+                    <div class="flex items-center gap-2 flex-wrap">
+                      <div class="flex items-center gap-1.5">
+                        ${last10Days.map(dk => {
+                          const done = getHabitCompletedToday(habit, dk);
+                          const dayNum = dk.split('-')[2];
+                          return `
+                            <button type="button" data-matrix-habit="${habit.id}" data-matrix-date="${dk}" title="${dk}"
+                              class="w-7 h-7 rounded-lg text-[11px] font-mono font-medium transition-all active:scale-90 ${done ? 'bg-emerald-500 text-white shadow-sm shadow-emerald-500/30' : 'bg-zinc-100 dark:bg-white/[0.05] text-zinc-500 dark:text-zinc-400 hover:bg-indigo-500/20'}">
+                              ${dayNum}
+                            </button>
+                          `;
+                        }).join('')}
+                      </div>
+                      <button type="button" data-edit-habit="${habit.id}" class="p-2 rounded-lg text-zinc-400 hover:text-white hover:bg-white/10 transition-colors">
+                        <i data-lucide="sliders-horizontal" class="w-4 h-4"></i>
+                      </button>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        `;
+      }
+
+      function renderAnalyticsView(animate = true) {
+        const last7 = Array.from({ length: 7 }, (_, i) => shiftDateKey(todayKey, i - 6));
+        const totalPossible = state.habits.length * 7;
+        const totalCompleted = last7.reduce((sum, dk) => sum + state.habits.filter(h => getHabitCompletedToday(h, dk)).length, 0);
+        const weeklyRate = totalPossible ? Math.round((totalCompleted / totalPossible) * 100) : 0;
+
+        const plannedMinutes = state.events.reduce((sum, e) => sum + Math.max(0, timeToMinutes(e.end) - timeToMinutes(e.start)), 0);
+        const plannedHours = (plannedMinutes / 60).toFixed(1);
+        const bestStreak = state.habits.reduce((m, h) => Math.max(m, h.bestStreak || 0, computeStreak(h)), 0);
+
+        return `
+          <div class="space-y-6 ${animate ? 'view-animate' : ''}">
+            <div>
+              <h1 class="text-xl font-bold tracking-tight">Analytiques &amp; Constance</h1>
+              <p class="text-xs text-zinc-500 dark:text-zinc-400">Vue synthétique de votre régularité sur 7 jours et de la répartition de votre temps.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="glass-card rounded-2xl p-5 ${animate ? 'motion-enter' : ''}" style="--stagger:0">
+                <div class="text-xs text-zinc-500 dark:text-zinc-400">Taux hebdomadaire</div>
+                <div class="text-2xl font-bold font-mono mt-1 text-emerald-400">${weeklyRate}%</div>
+              </div>
+              <div class="glass-card rounded-2xl p-5 ${animate ? 'motion-enter' : ''}" style="--stagger:1">
+                <div class="text-xs text-zinc-500 dark:text-zinc-400">Temps planifié</div>
+                <div class="text-2xl font-bold font-mono mt-1 text-indigo-400">${plannedHours} h</div>
+              </div>
+              <div class="glass-card rounded-2xl p-5 ${animate ? 'motion-enter' : ''}" style="--stagger:2">
+                <div class="text-xs text-zinc-500 dark:text-zinc-400">Record de série</div>
+                <div class="text-2xl font-bold font-mono mt-1 text-amber-400">${bestStreak} jours</div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+              <div class="lg:col-span-7 glass-card rounded-2xl p-5">
+                <h3 class="text-sm font-semibold mb-4">Constance des habitudes (7 derniers jours)</h3>
+                <div class="relative h-72">
+                  <canvas id="chart-consistency"></canvas>
+                </div>
+              </div>
+              <div class="lg:col-span-5 glass-card rounded-2xl p-5">
+                <h3 class="text-sm font-semibold mb-4">Temps planifié par catégorie</h3>
+                <div class="relative h-72">
+                  <canvas id="chart-categories"></canvas>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      function initAnalyticsCharts() {
+        if (typeof Chart === 'undefined') return;
+        const isDark = state.theme === 'dark';
+        const gridColor = isDark ? 'rgba(255,255,255,0.07)' : 'rgba(15,23,42,0.07)';
+        const textColor = isDark ? '#A1A1AA' : '#64748B';
+
+        const last7 = Array.from({ length: 7 }, (_, i) => shiftDateKey(todayKey, i - 6));
+        const labels = last7.map(dk => {
+          const [y, m, d] = dk.split('-').map(Number);
+          return new Date(y, m - 1, d).toLocaleDateString('fr-FR', { weekday: 'short', day: 'numeric' });
+        });
+        const pctSeries = last7.map(dk => {
+          if (!state.habits.length) return 0;
+          const done = state.habits.filter(h => getHabitCompletedToday(h, dk)).length;
+          return Math.round((done / state.habits.length) * 100);
+        });
+
+        const ctx1 = document.getElementById('chart-consistency');
+        if (ctx1) {
+          chartInstances.push(new Chart(ctx1, {
+            type: 'line',
+            data: {
+              labels,
+              datasets: [{
+                label: 'Complétion (%)',
+                data: pctSeries,
+                borderColor: '#6366F1',
+                backgroundColor: 'rgba(99, 102, 241, 0.18)',
+                fill: true,
+                tension: 0.38,
+                borderWidth: 2.5,
+                pointBackgroundColor: '#10B981',
+                pointRadius: 4
+              }]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              scales: {
+                y: { min: 0, max: 100, grid: { color: gridColor }, ticks: { color: textColor } },
+                x: { grid: { display: false }, ticks: { color: textColor } }
+              },
+              plugins: { legend: { display: false } }
+            }
+          }));
+        }
+
+        const catMinutes = {};
+        Object.keys(CATEGORY_META).forEach(c => { catMinutes[c] = 0; });
+        state.events.forEach(e => {
+          const mins = Math.max(0, timeToMinutes(e.end) - timeToMinutes(e.start));
+          catMinutes[e.category] = (catMinutes[e.category] || 0) + mins;
+        });
+
+        const ctx2 = document.getElementById('chart-categories');
+        if (ctx2) {
+          chartInstances.push(new Chart(ctx2, {
+            type: 'doughnut',
+            data: {
+              labels: Object.keys(catMinutes),
+              datasets: [{
+                data: Object.values(catMinutes).map(m => +(m / 60).toFixed(1)),
+                backgroundColor: Object.keys(catMinutes).map(c => CATEGORY_META[c].color),
+                borderWidth: 0
+              }]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              cutout: '66%',
+              plugins: {
+                legend: { position: 'bottom', labels: { color: textColor, boxWidth: 12, padding: 14 } }
+              }
+            }
+          }));
+        }
+      }
+
+      // ==========================================
+      // 8. MAIN RENDER & DELEGATED EVENT BINDING
+      // ==========================================
+      function renderCurrentView(animate = true) {
+        destroyCharts();
+        applyThemeAndMotion();
+        updateNavPill();
+
+        const main = document.getElementById('app-main');
+        if (!main) return;
+
+        if (state.activeTab === 'today') {
+          main.innerHTML = renderTodayView(animate);
+        } else if (state.activeTab === 'agenda') {
+          main.innerHTML = renderAgendaView(animate);
+        } else if (state.activeTab === 'habits') {
+          main.innerHTML = renderHabitsView(animate);
+        } else {
+          main.innerHTML = renderAnalyticsView(animate);
+          initAnalyticsCharts();
+        }
+
+        if (window.lucide) lucide.createIcons();
+      }
+
+      function setupGlobalListeners() {
+        document.querySelectorAll('[data-tab]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.activeTab = btn.dataset.tab;
+            saveState();
+            renderCurrentView(true);
+          });
+        });
+
+        document.getElementById('btn-theme-toggle')?.addEventListener('click', () => {
+          state.theme = state.theme === 'dark' ? 'light' : 'dark';
+          saveState();
+          renderCurrentView(false);
+        });
+
+        document.getElementById('btn-motion-toggle')?.addEventListener('click', () => {
+          state.reducedMotion = !state.reducedMotion;
+          saveState();
+          applyThemeAndMotion();
+          showToast(state.reducedMotion ? 'Animations réduites activées' : 'Animations fluides activées');
+        });
+
+        document.getElementById('btn-quick-add')?.addEventListener('click', openChoiceModal);
+
+        document.getElementById('modal-root')?.addEventListener('click', (e) => {
+          if (e.target.id === 'modal-root' || e.target.closest('[data-close-modal]')) {
+            closeModal();
+          }
+        });
+
+        document.getElementById('app-main')?.addEventListener('click', (e) => {
+          const toggleHabitBtn = e.target.closest('[data-toggle-habit]');
+          if (toggleHabitBtn) {
+            toggleHabit(toggleHabitBtn.dataset.toggleHabit, todayKey);
+            return;
+          }
+
+          const editHabitBtn = e.target.closest('[data-edit-habit]');
+          if (editHabitBtn) {
+            openHabitModal(editHabitBtn.dataset.editHabit);
+            return;
+          }
+
+          const matrixBtn = e.target.closest('[data-matrix-habit]');
+          if (matrixBtn) {
+            toggleHabit(matrixBtn.dataset.matrixHabit, matrixBtn.dataset.matrixDate);
+            return;
+          }
+
+          const periodBtn = e.target.closest('[data-period-filter]');
+          if (periodBtn) {
+            state.habitPeriodFilter = periodBtn.dataset.periodFilter;
+            saveState();
+            renderCurrentView(false);
+            return;
+          }
+
+          const toggleEventBtn = e.target.closest('[data-toggle-event]');
+          if (toggleEventBtn) {
+            toggleEventDone(toggleEventBtn.dataset.toggleEvent);
+            return;
+          }
+
+          const editEventBtn = e.target.closest('[data-edit-event]');
+          if (editEventBtn) {
+            openEventModal(editEventBtn.dataset.editEvent);
+            return;
+          }
+
+          const selectDateBtn = e.target.closest('[data-select-date]');
+          if (selectDateBtn) {
+            state.selectedAgendaDate = selectDateBtn.dataset.selectDate;
+            saveState();
+            renderCurrentView(false);
+            return;
+          }
+
+          if (e.target.closest('#btn-focus-toggle')) {
+            toggleFocusTimer();
+            return;
+          }
+          if (e.target.closest('#btn-focus-reset')) {
+            resetFocusTimer();
+            return;
+          }
+          if (e.target.closest('#btn-add-event-inline') || e.target.closest('#btn-agenda-new-event') || e.target.closest('#btn-empty-add-event')) {
+            openEventModal(null, state.selectedAgendaDate);
+            return;
+          }
+          if (e.target.closest('#btn-habits-new')) {
+            openHabitModal();
+            return;
+          }
+        });
+
+        window.addEventListener('resize', updateNavPill);
+      }
+
+      setupGlobalListeners();
+      renderCurrentView(true);
+
+      clockInterval = setInterval(() => {
+        const chip = document.getElementById('live-clock-chip');
+        if (chip) {
+          chip.textContent = new Date().toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' });
+        }
+      }, 30000);
+    })();
+  </script>
+</body>
+</html>
